@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    image: vhwata/tp2_microsservicos:loja-celulares
+    container_name: loja-celulares-api
+    ports:
+      - "8080:8080"
+    restart: always
